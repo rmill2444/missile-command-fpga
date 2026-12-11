@@ -26,7 +26,7 @@ A hardware implementation of a Missile Command-style game in Verilog: VGA output
 
 - `Missile_Command.v`: complete design (top level, `ps2_keyboard`, `enemy`, `in_circle`, `text_line`)
 - `*.qsf`: pin assignments for the board
-- `images/`: screenshots used in the wiki
+- `images`: screenshots used in the wiki
 
 ## Authors
 

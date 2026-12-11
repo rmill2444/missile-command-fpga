@@ -2,9 +2,9 @@
 
 A hardware implementation of a Missile Command-style game in Verilog: VGA output, PS/2 keyboard input, and no processor.
 
-![Gameplay](images/gameplay.png)
+![Gameplay](Gameplay.jpeg)
 
-**Full report (design, results, demo video):** see the [Wiki](https://github.com/YOUR_USERNAME/YOUR_REPO/wiki).
+**Full report (design, results, demo video):** see the [Wiki](https://github.com/rmill2444/missile-command-fpga/wiki).
 
 ## Controls
 
